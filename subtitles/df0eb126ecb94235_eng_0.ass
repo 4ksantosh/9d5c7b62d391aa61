@@ -1,0 +1,189 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:18.26,0:00:20.55,Default,,0,0,0,,Uh... what?
+Dialogue: 0,0:00:24.01,0:00:26.30,Default,,0,0,0,,[yawn]\N[sigh]
+Dialogue: 0,0:00:30.06,0:00:31.85,Default,,0,0,0,,Ughhhh...
+Dialogue: 0,0:00:31.93,0:00:34.35,Default,,0,0,0,,Uh, I know! I'm so bored!
+Dialogue: 0,0:00:34.43,0:00:37.01,Default,,0,0,0,,Nothing has happened\Nin forty cycles!
+Dialogue: 0,0:00:37.10,0:00:38.89,Default,,0,0,0,,Teletraan-X!
+Dialogue: 0,0:00:38.97,0:00:41.01,Default,,0,0,0,,Status report.
+Dialogue: 0,0:00:41.10,0:00:42.93,Default,,0,0,0,,[Teletraan-X]\NEverything's a-okay!
+Dialogue: 0,0:00:43.01,0:00:45.05,Default,,0,0,0,,Nothing new to report.
+Dialogue: 0,0:00:46.68,0:00:48.93,Default,,0,0,0,,Carry on, Autobots.
+Dialogue: 0,0:00:50.89,0:00:52.72,Default,,0,0,0,,[groan]
+Dialogue: 0,0:00:56.85,0:00:58.77,Default,,0,0,0,,Uhh...
+Dialogue: 0,0:00:58.85,0:01:01.43,Default,,0,0,0,,I must get out of here.
+Dialogue: 0,0:01:03.51,0:01:05.30,Default,,0,0,0,,-Let's go grab a shuttle!\N-Oh-ho-ho!
+Dialogue: 0,0:01:05.39,0:01:07.27,Default,,0,0,0,,Finally, an adventure!
+Dialogue: 0,0:01:07.35,0:01:09.23,Default,,0,0,0,,-Woohoo!\N-Alright!
+Dialogue: 0,0:01:11.22,0:01:13.39,Default,,0,0,0,,-Ha ha! Woohoo!\N-Yeah!
+Dialogue: 0,0:01:13.47,0:01:15.64,Default,,0,0,0,,-Yeah!\N-Ha ha ha!
+Dialogue: 0,0:01:18.85,0:01:20.89,Default,,0,0,0,,[rock music play]
+Dialogue: 0,0:01:36.64,0:01:39.06,Default,,0,0,0,,{\i1}♪ More than meets the eye ♪{\i0}
+Dialogue: 0,0:01:46.01,0:01:49.30,Default,,0,0,0,,-Can you believe it?\N-No, I cannot.
+Dialogue: 0,0:01:49.39,0:01:51.31,Default,,0,0,0,,That was absolutely, positively,
+Dialogue: 0,0:01:51.39,0:01:54.85,Default,,0,0,0,,the most boring nebula\NI have ever seen.
+Dialogue: 0,0:01:54.93,0:01:57.68,Default,,0,0,0,,Even the ionized gasses\Nwere disappointing!
+Dialogue: 0,0:01:57.76,0:02:00.18,Default,,0,0,0,,Ugh! Guess we better\Nget back to the bridge.
+Dialogue: 0,0:02:21.06,0:02:23.39,Default,,0,0,0,,-The lights are out.\N-Why is that?
+Dialogue: 0,0:02:23.47,0:02:26.51,Default,,0,0,0,,I don't know.\NBecause there's no power?
+Dialogue: 0,0:02:26.60,0:02:28.85,Default,,0,0,0,,-Why is there no power?\N-Good point.
+Dialogue: 0,0:02:28.93,0:02:31.81,Default,,0,0,0,,And why is everyone\Njust standing around?
+Dialogue: 0,0:02:32.51,0:02:34.30,Default,,0,0,0,,Hello?
+Dialogue: 0,0:02:37.35,0:02:39.43,Default,,0,0,0,,They all seem to be stuck in\Nstand-by mode.
+Dialogue: 0,0:02:39.51,0:02:42.26,Default,,0,0,0,,I can't believe it!\NSomething finally happened
+Dialogue: 0,0:02:42.35,0:02:45.10,Default,,0,0,0,,and we missed it!
+Dialogue: 0,0:02:45.18,0:02:46.93,Default,,0,0,0,,What are the odds?
+Dialogue: 0,0:02:47.01,0:02:49.34,Default,,0,0,0,,[Grimlock] They must have been\Nattacked by space pirates.
+Dialogue: 0,0:02:49.43,0:02:51.14,Default,,0,0,0,,Like we were on Hopak Nine!
+Dialogue: 0,0:02:51.22,0:02:53.43,Default,,0,0,0,,I don't think it was space\Npirates this time.
+Dialogue: 0,0:02:53.51,0:02:55.34,Default,,0,0,0,,Looks like they were hit\Nby a fast-moving
+Dialogue: 0,0:02:55.43,0:02:57.81,Default,,0,0,0,,-electro-magnetic storm.\N-Fortunately for us,
+Dialogue: 0,0:02:57.89,0:03:01.02,Default,,0,0,0,,we were shielded by that boring\Nnebula. [gasp]
+Dialogue: 0,0:03:01.10,0:03:03.48,Default,,0,0,0,,The only way we're going to be\Nable to bring them out of--
+Dialogue: 0,0:03:04.64,0:03:07.35,Default,,0,0,0,,Hello! Arcee to Grimlock!
+Dialogue: 0,0:03:07.43,0:03:09.93,Default,,0,0,0,,What are you--
+Dialogue: 0,0:03:10.01,0:03:11.64,Default,,0,0,0,,Magnificent!
+Dialogue: 0,0:03:11.72,0:03:13.60,Default,,0,0,0,,[squawks]
+Dialogue: 0,0:03:26.22,0:03:28.85,Default,,0,0,0,,Air hammers! I can't believe it.
+Dialogue: 0,0:03:28.93,0:03:31.72,Default,,0,0,0,,Even I have never seen\Nsuch a sight.
+Dialogue: 0,0:03:31.81,0:03:34.56,Default,,0,0,0,,This is a once\Nin a millennia experience.
+Dialogue: 0,0:03:34.64,0:03:36.35,Default,,0,0,0,,So beautiful!
+Dialogue: 0,0:03:36.43,0:03:39.01,Default,,0,0,0,,[Grimlock] And incredibly\Ndangerous! Did you know,
+Dialogue: 0,0:03:39.10,0:03:41.52,Default,,0,0,0,,their skulls are the hardest\Nsubstance in the universe?
+Dialogue: 0,0:03:41.60,0:03:44.56,Default,,0,0,0,,I heard they can just tear\Nright through a ship.
+Dialogue: 0,0:03:44.64,0:03:47.47,Default,,0,0,0,,Oh, that's not a problem\Nif you have shields--
+Dialogue: 0,0:03:48.64,0:03:50.89,Default,,0,0,0,,[both] THE SHIELDS!
+Dialogue: 0,0:03:50.97,0:03:52.47,Default,,0,0,0,,[thud]
+Dialogue: 0,0:03:52.56,0:03:54.69,Default,,0,0,0,,-Grim, we don't have power!\N-Hmm.
+Dialogue: 0,0:03:54.76,0:03:57.55,Default,,0,0,0,,So we can't fly the ship\Nout of the way...
+Dialogue: 0,0:03:57.64,0:04:01.18,Default,,0,0,0,,I know!  Remember when we had\N10,000 berserking Bantors
+Dialogue: 0,0:04:01.26,0:04:05.76,Default,,0,0,0,,-stampeding right at us?\N-Oh, yeah!
+Dialogue: 0,0:04:05.85,0:04:07.98,Default,,0,0,0,,[Arcee] Great work on the wings,\NGrimlock.
+Dialogue: 0,0:04:10.22,0:04:11.93,Default,,0,0,0,,Oh, but it's that face you\Npainted
+Dialogue: 0,0:04:12.01,0:04:14.43,Default,,0,0,0,,that really brings it all\Ntogether!
+Dialogue: 0,0:04:16.85,0:04:18.60,Default,,0,0,0,,[squawks and screeches]
+Dialogue: 0,0:04:22.35,0:04:24.64,Default,,0,0,0,,[Air Hammer call]
+Dialogue: 0,0:04:24.72,0:04:26.60,Default,,0,0,0,,[Air Hammer calls]
+Dialogue: 0,0:04:30.22,0:04:32.72,Default,,0,0,0,,[triumphant music plays]
+Dialogue: 0,0:04:32.81,0:04:34.85,Default,,0,0,0,,-Yeah!\N-Woo! Yeah!
+Dialogue: 0,0:04:47.31,0:04:49.23,Default,,0,0,0,,Ha-ha! Well done!
+Dialogue: 0,0:04:49.31,0:04:51.89,Default,,0,0,0,,That was almost as good\Nas your Bantor call!
+Dialogue: 0,0:04:51.97,0:04:54.43,Default,,0,0,0,,Almost? It was right on!
+Dialogue: 0,0:04:54.51,0:04:57.01,Default,,0,0,0,,You know, the Air Hammers\Nare usually only seen
+Dialogue: 0,0:04:57.10,0:04:59.48,Default,,0,0,0,,just before a comet storm.
+Dialogue: 0,0:05:00.06,0:05:01.98,Default,,0,0,0,,[blast]
+Dialogue: 0,0:05:03.89,0:05:05.81,Default,,0,0,0,,[both] COMET STORM!
+Dialogue: 0,0:05:08.22,0:05:09.89,Default,,0,0,0,,[crash, thud]
+Dialogue: 0,0:05:09.97,0:05:12.60,Default,,0,0,0,,I don't suppose we could lure\Nthese comets away.
+Dialogue: 0,0:05:12.68,0:05:15.01,Default,,0,0,0,,Or even better,\Npower our shields!
+Dialogue: 0,0:05:15.10,0:05:17.10,Default,,0,0,0,,Wait!\NWe didn't have shields
+Dialogue: 0,0:05:17.18,0:05:19.39,Default,,0,0,0,,when that crystal ice\Nmoon collapsed! [gasp]
+Dialogue: 0,0:05:19.47,0:05:21.14,Default,,0,0,0,,No! We had--
+Dialogue: 0,0:05:21.22,0:05:23.35,Default,,0,0,0,,-Ha ha ha ha!\N-[pew]
+Dialogue: 0,0:05:23.43,0:05:25.39,Default,,0,0,0,,-[joyous laughter]\N-[pew, blast]
+Dialogue: 0,0:05:29.97,0:05:31.80,Default,,0,0,0,,Ah ha ha ha!
+Dialogue: 0,0:05:33.26,0:05:35.51,Default,,0,0,0,,O-kay!
+Dialogue: 0,0:05:35.60,0:05:37.73,Default,,0,0,0,,-[lasers blast]\N-Woo-hoo!
+Dialogue: 0,0:05:44.43,0:05:46.18,Default,,0,0,0,,That was fantastic!
+Dialogue: 0,0:05:46.26,0:05:48.51,Default,,0,0,0,,So much fun!
+Dialogue: 0,0:05:48.60,0:05:51.64,Default,,0,0,0,,That comet storm seemed to rise\Nout of nowhere, don't you think?
+Dialogue: 0,0:05:51.72,0:05:54.89,Default,,0,0,0,,Well, sometimes they're caused\Nby an energy wave from a--
+Dialogue: 0,0:05:57.06,0:05:59.10,Default,,0,0,0,,[both] SUPERNOVA!
+Dialogue: 0,0:05:59.18,0:06:01.35,Default,,0,0,0,,There's nothing we can do\Nagainst a supernova
+Dialogue: 0,0:06:01.43,0:06:03.47,Default,,0,0,0,,if we don't have shields!
+Dialogue: 0,0:06:03.56,0:06:06.23,Default,,0,0,0,,Then we need to power this ship!
+Dialogue: 0,0:06:06.31,0:06:08.44,Default,,0,0,0,,We must use the Allspark!
+Dialogue: 0,0:06:08.51,0:06:11.76,Default,,0,0,0,,-It's the only way.\N-But only Cheetor can do that!
+Dialogue: 0,0:06:13.43,0:06:15.43,Default,,0,0,0,,Wake up, Cheetor!\NWe need your help.
+Dialogue: 0,0:06:16.26,0:06:17.26,Default,,0,0,0,,Grab him!
+Dialogue: 0,0:06:18.14,0:06:21.35,Default,,0,0,0,,-This had better work!\N-It will!
+Dialogue: 0,0:06:21.43,0:06:23.01,Default,,0,0,0,,[bang, bang]
+Dialogue: 0,0:06:23.10,0:06:26.43,Default,,0,0,0,,I don't know, it doesn't seem\Nto be working.
+Dialogue: 0,0:06:26.51,0:06:29.64,Default,,0,0,0,,But usually when he touches it,\Nit just happens!
+Dialogue: 0,0:06:30.31,0:06:32.10,Default,,0,0,0,,[bang, squeak]
+Dialogue: 0,0:06:33.06,0:06:35.89,Default,,0,0,0,,Nothing's happening!
+Dialogue: 0,0:06:35.97,0:06:38.01,Default,,0,0,0,,[crash] We only need to power\Nthe shields long enough
+Dialogue: 0,0:06:38.10,0:06:39.98,Default,,0,0,0,,for the supernova to pass.
+Dialogue: 0,0:06:40.06,0:06:42.31,Default,,0,0,0,,We don't have any other\Nsources of power!
+Dialogue: 0,0:06:42.39,0:06:44.02,Default,,0,0,0,,Remember when we used a shuttle
+Dialogue: 0,0:06:44.10,0:06:45.81,Default,,0,0,0,,to jump start\Nthat helium mining rig?
+Dialogue: 0,0:06:45.89,0:06:48.72,Default,,0,0,0,,No, won't work. The shuttles\Ndon't have any power!
+Dialogue: 0,0:06:48.81,0:06:50.85,Default,,0,0,0,,What about our lava sailing\Ntrip to..
+Dialogue: 0,0:06:50.93,0:06:53.10,Default,,0,0,0,,[both] Hopak Nine!
+Dialogue: 0,0:06:55.06,0:06:58.89,Default,,0,0,0,,-Do you see any volcanoes around here?\N-No, I don't.
+Dialogue: 0,0:06:58.97,0:07:01.55,Default,,0,0,0,,[gasp] Wait! I've got it!
+Dialogue: 0,0:07:03.81,0:07:05.77,Default,,0,0,0,,[thud] We only need to power\Nthe shields
+Dialogue: 0,0:07:05.85,0:07:07.60,Default,,0,0,0,,for a single astrocycle.
+Dialogue: 0,0:07:07.68,0:07:10.68,Default,,0,0,0,,And I've got a power source\Nthat can do that right here.
+Dialogue: 0,0:07:10.76,0:07:13.26,Default,,0,0,0,,My spark!
+Dialogue: 0,0:07:13.35,0:07:16.10,Default,,0,0,0,,B-but-- You won't survive that!
+Dialogue: 0,0:07:16.18,0:07:19.01,Default,,0,0,0,,If I don't do this,\Nno-one will survive.
+Dialogue: 0,0:07:19.10,0:07:21.06,Default,,0,0,0,,Oh yes they will.
+Dialogue: 0,0:07:21.14,0:07:22.64,Default,,0,0,0,,[gasp]
+Dialogue: 0,0:07:22.72,0:07:26.47,Default,,0,0,0,,Because I'm going to save\Neveryone! Including you!
+Dialogue: 0,0:07:26.56,0:07:28.81,Default,,0,0,0,,What? It was my idea!
+Dialogue: 0,0:07:28.89,0:07:30.77,Default,,0,0,0,,[struggle grunts]
+Dialogue: 0,0:07:30.85,0:07:32.93,Default,,0,0,0,,-Grrrrr!\N-Come on, come on!
+Dialogue: 0,0:07:34.18,0:07:36.26,Default,,0,0,0,,Whoa! [thud]\NUgh..!
+Dialogue: 0,0:07:39.39,0:07:41.18,Default,,0,0,0,,[impact grunts]
+Dialogue: 0,0:07:42.35,0:07:44.14,Default,,0,0,0,,Huh?
+Dialogue: 0,0:07:44.22,0:07:46.43,Default,,0,0,0,,[combat noises]
+Dialogue: 0,0:07:49.43,0:07:50.93,Default,,0,0,0,,[gasp]
+Dialogue: 0,0:07:51.01,0:07:53.26,Default,,0,0,0,,I'm not going\Nto let you do this.
+Dialogue: 0,0:07:55.06,0:07:57.85,Default,,0,0,0,,I'm not going\Nto let you do this!
+Dialogue: 0,0:07:57.93,0:07:59.81,Default,,0,0,0,,[fighting yells]
+Dialogue: 0,0:08:12.60,0:08:14.52,Default,,0,0,0,,Ergh!
+Dialogue: 0,0:08:15.89,0:08:18.02,Default,,0,0,0,,[fighting noises]
+Dialogue: 0,0:08:18.76,0:08:20.72,Default,,0,0,0,,[thud]
+Dialogue: 0,0:08:20.81,0:08:22.73,Default,,0,0,0,,[struggle noises]
+Dialogue: 0,0:08:26.47,0:08:28.10,Default,,0,0,0,,Ugh!
+Dialogue: 0,0:08:28.18,0:08:29.93,Default,,0,0,0,,[roar]
+Dialogue: 0,0:08:30.47,0:08:32.35,Default,,0,0,0,,[roar]
+Dialogue: 0,0:08:33.51,0:08:35.47,Default,,0,0,0,,Hmmm?
+Dialogue: 0,0:08:36.89,0:08:38.81,Default,,0,0,0,,[growls]
+Dialogue: 0,0:08:40.22,0:08:42.30,Default,,0,0,0,,[roar]
+Dialogue: 0,0:08:43.43,0:08:45.64,Default,,0,0,0,,Oof!
+Dialogue: 0,0:08:45.72,0:08:47.64,Default,,0,0,0,,[grumble]
+Dialogue: 0,0:08:49.31,0:08:51.35,Default,,0,0,0,,[roar]
+Dialogue: 0,0:08:51.85,0:08:54.18,Default,,0,0,0,,Huh?
+Dialogue: 0,0:08:54.26,0:08:56.09,Default,,0,0,0,,-[combat grunts]\N-[roar]
+Dialogue: 0,0:08:58.14,0:08:59.89,Default,,0,0,0,,[roar]
+Dialogue: 0,0:09:02.47,0:09:04.55,Default,,0,0,0,,[tap-tap-tap]
+Dialogue: 0,0:09:04.64,0:09:06.72,Default,,0,0,0,,-[gasp]\N-GRIMLOCK HEAR...
+Dialogue: 0,0:09:06.81,0:09:09.23,Default,,0,0,0,,Something banging on the window!
+Dialogue: 0,0:09:09.31,0:09:11.10,Default,,0,0,0,,[tap-tap-tap]
+Dialogue: 0,0:09:12.64,0:09:15.14,Default,,0,0,0,,[gasp]
+Dialogue: 0,0:09:15.22,0:09:17.55,Default,,0,0,0,,-[tap-tap-tap]\N-[Arcee] Teletraan-X!
+Dialogue: 0,0:09:20.64,0:09:23.77,Default,,0,0,0,,I was ejected during\Nthe electro-magnetic wave!
+Dialogue: 0,0:09:23.85,0:09:25.48,Default,,0,0,0,,And then, I had to fight my way
+Dialogue: 0,0:09:25.56,0:09:28.14,Default,,0,0,0,,through a herd of wild\NAir Hammers of all things!
+Dialogue: 0,0:09:28.22,0:09:30.76,Default,,0,0,0,,And I barely made it\Nthrough a comet storm.
+Dialogue: 0,0:09:30.85,0:09:33.52,Default,,0,0,0,,Someone was shooting\Nat me the whole time!
+Dialogue: 0,0:09:35.01,0:09:36.89,Default,,0,0,0,,Now, would you believe it,
+Dialogue: 0,0:09:36.97,0:09:39.26,Default,,0,0,0,,there's a supernova outside!
+Dialogue: 0,0:09:39.35,0:09:42.77,Default,,0,0,0,,We need to reboot the power and\Nraise the shields immediately!
+Dialogue: 0,0:09:42.85,0:09:45.39,Default,,0,0,0,,-We know!\N-That's what we were tying to--
+Dialogue: 0,0:09:51.22,0:09:52.85,Default,,0,0,0,,[joyous laughter]
+Dialogue: 0,0:09:52.93,0:09:54.89,Default,,0,0,0,,[triumphant music plays]
+Dialogue: 0,0:10:01.60,0:10:03.56,Default,,0,0,0,,Hmmm.
+Dialogue: 0,0:10:07.72,0:10:11.55,Default,,0,0,0,,Our friends have no idea what\Na grand adventure we've had.
+Dialogue: 0,0:10:11.64,0:10:14.43,Default,,0,0,0,,Yeah! We'll have to do it\Nagain sometime.
+Dialogue: 0,0:10:18.18,0:10:19.81,Default,,0,0,0,,[sigh]
+Dialogue: 0,0:10:19.89,0:10:23.02,Default,,0,0,0,,I know! I'm soooo bored.
+Dialogue: 0,0:10:23.10,0:10:25.89,Default,,0,0,0,,You wanna swipe a shuttle?
+Dialogue: 0,0:10:25.97,0:10:27.76,Default,,0,0,0,,-Woo-hoo!\N-Yeah, alright!
+Dialogue: 0,0:10:27.85,0:10:29.77,Default,,0,0,0,,-Ha-ha-ha!\N-Woooo!
+Dialogue: 0,0:10:31.06,0:10:35.06,Default,,0,0,0,,♪♪
+Dialogue: 0,0:10:38.56,0:10:40.56,Default,,0,0,0,,{\i1}♪ More than meets the eye ♪{\i0}
